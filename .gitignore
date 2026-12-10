@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compilación y distribución
+build/
+dist/
+Output/
+
+# Datos locales
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Configuración y archivos temporales
+.env
+.pytest_cache/
+.coverage
+*.log
